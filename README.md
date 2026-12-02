@@ -1,4 +1,4 @@
-<h1 align="center">Ciao, sono Alfonso Crisci 👋</h1>
+<h1 align="center">Alfonso Crisci</h1>
 
 <p align="center">
   <b>Ricercatore in biometeorologia, clima e salute</b> · CNR – Istituto per la BioEconomia (IBE), Firenze<br>
@@ -138,4 +138,4 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 - ✉️ Personale / Personal: [alfcrisci@gmail.com](mailto:alfcrisci@gmail.com)
 - 🏛️ Istituto per la BioEconomia — CNR, Firenze · [www.ibe.cnr.it](https://www.ibe.cnr.it)
 
-Sono aperto a collaborazioni su **clima, caldo e salute**, clima urbano e strumenti open source per la biometeorologia.
+Sono aperto a collaborazioni su **clima, meteo e salute, clima urbano e strumenti open source per la biometeorologia**.
