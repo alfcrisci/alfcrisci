@@ -1,4 +1,4 @@
-<h1 align="center">Ciao, sono Alfonso Crisci 👋</h1>
+<h1 align="center">Alfonso Crisci </h1>
 
 <p align="center">
   <b>Ricercatore in biometeorologia, clima e salute</b> · CNR – Istituto per la BioEconomia (IBE), Firenze<br>
