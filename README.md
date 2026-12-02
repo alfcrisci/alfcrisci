@@ -9,6 +9,7 @@
   <a href="https://orcid.org/0000-0002-5495-6695"><img src="https://img.shields.io/badge/ORCID-0000--0002--5495--6695-A6CE39?logo=orcid&logoColor=white" alt="ORCID"></a>
   <a href="https://www.ibe.cnr.it"><img src="https://img.shields.io/badge/CNR--IBE-Firenze-005a9c" alt="CNR-IBE"></a>
   <a href="https://iris.cnr.it/cris/rp/rp23893"><img src="https://img.shields.io/badge/Pubblicazioni-IRIS%20CNR-lightgrey" alt="IRIS CNR"></a>
+  <a href="https://scholar.google.it/citations?user=D6YYpg0AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-profilo-4285F4?logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://openalex.org/authors/orcid:0000-0002-5495-6695"><img src="https://img.shields.io/badge/OpenAlex-profilo-orange" alt="OpenAlex"></a>
   <a href="mailto:alfonso.crisci@cnr.it"><img src="https://img.shields.io/badge/alfonso.crisci@cnr.it-005a9c?logo=maildotru&logoColor=white" alt="Email CNR"></a>
   <a href="mailto:alfcrisci@gmail.com"><img src="https://img.shields.io/badge/alfcrisci@gmail.com-D14836?logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -18,7 +19,7 @@
 
 ## 🌡️ Chi sono / About me
 
-Da oltre vent'anni studio come **il tempo e il clima influenzano la salute delle persone, il lavoro e il territorio**:
+Agronomo di formazione, statistico e analista di dati per vocazione, dal 1997 studio come **il tempo e il clima influenzano la salute delle persone, il lavoro e il territorio**:
 caldo e ondate di calore, isole di calore urbane, comfort termico, stress da calore sul lavoro, eventi estremi.
 Unisco **dati meteo-climatici, telerilevamento e analisi statistica** e trasformo i risultati in strumenti operativi,
 come la catena di previsione biometeorologica **Meteosalute** del CNR-IBE e i sistemi di allerta per il caldo sul lavoro.
@@ -40,7 +41,23 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 | 👷 **Caldo e lavoro** | stress termico occupazionale, perdita di produttività, piattaforma HEAT-SHIELD |
 | 🛰️ **Telerilevamento** | LST e NDVI da MODIS, Landsat e ASTER, downscaling |
 | 🌧️ **Clima ed estremi** | trend di temperatura, piogge estreme, ondate di calore in Italia ed Europa |
-| 🦟 **Ambiente e biologia** | modelli per la zanzara tigre, agrometeorologia, vite, piante officinali |
+| 🦟 **Vettori e rischio ambientale** | modelli per la zanzara tigre e le zecche, rischio di trasmissione vettoriale |
+| 🧪 **Statistica per la salute e l'alimentazione** | dati epidemiologici, micotossine nelle diete europee, modelli dose-risposta |
+| 🌿 **Agricoltura e piante** | scenari climatici per l'agricoltura, vite, chemiotipi di piante officinali |
+
+### 🧭 Percorso / Career
+
+- **2009 – oggi** · Ricercatore, CNR – Istituto per la BioEconomia (IBE, prima IBIMET), Firenze
+- **2002 – 2009** · Ricercatore a tempo determinato, CNR – Istituto di Biometeorologia (IBIMET) e Laboratorio LaMMA (CNR – Regione Toscana)
+- **1997 – 2002** · Borsista e assegnista di ricerca, CNR – IBIMET: analisi di serie climatiche e dati biometeorologici
+- **1995** · Laurea in Scienze Agrarie, Università di Firenze (110/110 e lode), tesi sui metodi per valutare l'impatto dei cambiamenti climatici in agricoltura
+
+### 🤝 Progetti principali / Main projects
+
+**METEOSALUTE** (rischio ambientale per le persone fragili) · **WORKLIMATE** e **HEAT-SHIELD** (caldo e lavoratori, sistemi di allerta) ·
+**CARISMAND** (rischio e comunicazione nelle emergenze) · **DISASTER 2.0** (flussi informativi delle allerte meteo sui social) ·
+**REDLAV** (zanzara tigre e zecche) · **CLIMAGRI** (scenari climatici per l'agricoltura) ·
+**MYCHYF** (micotossine e dose-risposta) · **NATURALTEX / ISATEM** (comfort termico di abbigliamento e materiali tessili)
 
 ---
 
@@ -75,7 +92,7 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 - **Monitoring environmental heat on urban green infrastructure in central Italy based on the Florence case study** — *Scientific Reports*, 2026 · [doi](https://doi.org/10.1038/s41598-025-34090-4)
 - **Exploring the effectiveness of a heat-related occupational prevention policy: a case study from Italy** — *JESEE*, 2025 · [doi](https://doi.org/10.1038/s41370-025-00831-w)
 
-➡️ Elenco completo su [IRIS CNR](https://iris.cnr.it/cris/rp/rp23893) e [ORCID](https://orcid.org/0000-0002-5495-6695).
+➡️ Elenco completo con le citazioni su [Google Scholar](https://scholar.google.it/citations?user=D6YYpg0AAAAJ), [IRIS CNR](https://iris.cnr.it/cris/rp/rp23893) e [ORCID](https://orcid.org/0000-0002-5495-6695).
 
 ---
 
