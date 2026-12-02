@@ -1,18 +1,18 @@
 TY  - COMP
-AU  - Project, MeteoSalute
-AU  - Alfonso
-TI  - alfcrisci/mapheatrisk: mapheatrisk
+AU  - Crisci, Alfonso
+AU  - Morabito, Marco
+TI  - mapheatrisk: Mapping Heat-Related Risk for the Elderly in Italian Cities
 PY  - 2026
 DA  - 2026/12/02
 T2  - Zenodo
 PB  - Zenodo
 DO  - 10.5281/zenodo.24746625
 UR  - https://doi.org/10.5281/zenodo.24746625
-ID  - Project2026alfcriscimapheatrisk
+ID  - Crisci2026mapheatrisk
 ER  - 
 
 TY  - COMP
-AU  - Alfonso
+AU  - Crisci, Alfonso
 TI  - alfcrisci/PyMeteoSalute: Pymeteosalute
 PY  - 2026
 DA  - 2026/12/02
@@ -20,7 +20,7 @@ T2  - Zenodo
 PB  - Zenodo
 DO  - 10.5281/zenodo.24746568
 UR  - https://doi.org/10.5281/zenodo.24746568
-ID  - Alfonso2026alfcrisciPyMeteoSalute
+ID  - Crisci2026alfcrisciPyMeteoSalute
 ER  - 
 
 TY  - COMP
