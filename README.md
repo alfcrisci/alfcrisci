@@ -1,7 +1,7 @@
 <h1 align="center">Alfonso Crisci </h1>
 
 <p align="center">
-  <b>Ricercatore in biometeorologia, clima e salute</b> · CNR – Istituto per la BioEconomia (IBE), Firenze<br>
+  <b>Ricercatore in biometeorologia, climatologia e biodiversità</b> · CNR – Istituto per la BioEconomia (IBE), Firenze<br>
   <i>Biometeorology, climate &amp; health researcher · National Research Council of Italy (CNR-IBE), Florence</i>
 </p>
 
