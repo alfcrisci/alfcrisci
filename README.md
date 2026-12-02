@@ -1,19 +1,46 @@
-# Ciao, sono Alfonso Crisci 👋
+<h1 align="center">Ciao, sono Alfonso Crisci 👋</h1>
 
-**Ricercatore in biometeorologia e clima** all'[Istituto per la BioEconomia del CNR (CNR-IBE)](https://www.ibe.cnr.it), Firenze.
-*Biometeorology & climate researcher at the Institute of BioEconomy, National Research Council of Italy.*
+<p align="center">
+  <b>Ricercatore in biometeorologia, clima e salute</b> · CNR – Istituto per la BioEconomia (IBE), Firenze<br>
+  <i>Biometeorology, climate &amp; health researcher · National Research Council of Italy (CNR-IBE), Florence</i>
+</p>
 
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--5495--6695-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-5495-6695)
-[![CNR-IBE](https://img.shields.io/badge/CNR--IBE-Firenze-005a9c)](https://www.ibe.cnr.it)
-[![IRIS CNR](https://img.shields.io/badge/Pubblicazioni-IRIS%20CNR-lightgrey)](https://iris.cnr.it/cris/rp/rp23893)
+<p align="center">
+  <a href="https://orcid.org/0000-0002-5495-6695"><img src="https://img.shields.io/badge/ORCID-0000--0002--5495--6695-A6CE39?logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://www.ibe.cnr.it"><img src="https://img.shields.io/badge/CNR--IBE-Firenze-005a9c" alt="CNR-IBE"></a>
+  <a href="https://iris.cnr.it/cris/rp/rp23893"><img src="https://img.shields.io/badge/Pubblicazioni-IRIS%20CNR-lightgrey" alt="IRIS CNR"></a>
+  <a href="https://openalex.org/authors/orcid:0000-0002-5495-6695"><img src="https://img.shields.io/badge/OpenAlex-profilo-orange" alt="OpenAlex"></a>
+  <a href="mailto:alfonso.crisci@cnr.it"><img src="https://img.shields.io/badge/alfonso.crisci@cnr.it-005a9c?logo=maildotru&logoColor=white" alt="Email CNR"></a>
+  <a href="mailto:alfcrisci@gmail.com"><img src="https://img.shields.io/badge/alfcrisci@gmail.com-D14836?logo=gmail&logoColor=white" alt="Gmail"></a>
+</p>
 
-Mi occupo di **clima, caldo e salute**: indici di comfort termico e di stress da calore,
-isole di calore urbane, rischio da caldo per le persone, dati meteo-climatici e telerilevamento.
-Scrivo soprattutto in **R** e **Python** e pubblico codice e dati dei miei lavori in modo riproducibile.
+---
 
-*I work on climate, heat and health: thermal-comfort and heat-stress indices, urban heat islands,
-heat-related risk, weather/climate data and remote sensing — mostly in R and Python, with open,
-reproducible code and data.*
+## 🌡️ Chi sono / About me
+
+Da oltre vent'anni studio come **il tempo e il clima influenzano la salute delle persone, il lavoro e il territorio**:
+caldo e ondate di calore, isole di calore urbane, comfort termico, stress da calore sul lavoro, eventi estremi.
+Unisco **dati meteo-climatici, telerilevamento e analisi statistica** e trasformo i risultati in strumenti operativi,
+come la catena di previsione biometeorologica **Meteosalute** del CNR-IBE e i sistemi di allerta per il caldo sul lavoro.
+
+Credo nella **scienza aperta e riproducibile**: per molti articoli pubblico qui codice e dati.
+
+*For over twenty years I have studied how weather and climate affect human health, work and the territory — heat waves,
+urban heat islands, thermal comfort, occupational heat stress, extremes — combining climate data, remote sensing and
+statistics, and turning results into operational tools such as the CNR-IBE **Meteosalute** forecasting chain.*
+
+**In numeri** *(OpenAlex, dicembre 2026)*: oltre **200 pubblicazioni**, più di **4.200 citazioni**, **h-index 37**.
+
+### Temi di ricerca / Research areas
+
+| | |
+|---|---|
+| 🔥 **Caldo e salute** | indici biometeorologici (UTCI, PET, WBGT…), mortalità e rischio da caldo, sistemi di allerta |
+| 🏙️ **Clima urbano** | isole di calore superficiali, hotspot termici, ruolo del verde e delle superfici ad alto albedo |
+| 👷 **Caldo e lavoro** | stress termico occupazionale, perdita di produttività, piattaforma HEAT-SHIELD |
+| 🛰️ **Telerilevamento** | LST e NDVI da MODIS, Landsat e ASTER, downscaling |
+| 🌧️ **Clima ed estremi** | trend di temperatura, piogge estreme, ondate di calore in Italia ed Europa |
+| 🦟 **Ambiente e biologia** | modelli per la zanzara tigre, agrometeorologia, vite, piante officinali |
 
 ---
 
@@ -21,12 +48,44 @@ reproducible code and data.*
 
 | Progetto | Linguaggio | Cosa fa |
 |---|---|---|
-| [**salutepy**](https://github.com/alfcrisci/salutepy) | Python | Indici biometeorologici (UTCI, PET, PMV, WBGT, heat index…) su dati in griglia GRIB/NetCDF/GeoTIFF: la catena operativa **Meteosalute** del CNR-IBE in Python. |
-| [**rBiometeo**](https://github.com/alfcrisci/rBiometeo) | R / JavaScript | Pacchetto R (via V8) con le funzioni biometeorologiche della libreria `biometeo.js`. |
-| [**urbanheatisland**](https://github.com/alfcrisci/urbanheatisland) | R | Isola di calore urbana: acquisizione LST MODIS, interpolazione della temperatura dell'aria, metriche UHI, downscaling e analisi degli hotspot (Gi\*, Local Moran). |
-| [**mapheatrisk**](https://github.com/alfcrisci/mapheatrisk) | R | Mappatura a 100 m del rischio da caldo per gli anziani (indice HERI) in 11 città italiane, da LST/NDVI MODIS e dati di popolazione. |
-| [**rAedesSim**](https://github.com/alfcrisci/rAedesSim) | R | Modellazione della dinamica di popolazione della zanzara tigre (*Aedes albopictus*) guidata dal meteo. |
+| [**salutepy**](https://github.com/alfcrisci/salutepy) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24525397-blue)](https://doi.org/10.5281/zenodo.24525397) | Python | Indici biometeorologici e di stress da calore (UTCI, PET, PMV, WBGT di Liljegren, heat index, humidex…) su dati in griglia GRIB, NetCDF e GeoTIFF. È la catena operativa **Meteosalute** del CNR-IBE in Python, con kernel compilati (numba). |
+| [**rBiometeo**](https://github.com/alfcrisci/rBiometeo) | R / JavaScript | Pacchetto R (via V8) con le funzioni biometeorologiche della libreria `biometeo.js`, base della catena Meteosalute in R. |
+| [**urbanheatisland**](https://github.com/alfcrisci/urbanheatisland) | R | Isola di calore urbana: acquisizione LST MODIS (AppEEARS), interpolazione della temperatura dell'aria, metriche UHI, downscaling (regression kriging, random forest) e hotspot (Getis-Ord Gi\*, Local Moran). |
+| [**mapheatrisk**](https://github.com/alfcrisci/mapheatrisk) | R | Mappe a 100 m del rischio da caldo per gli anziani (indice HERI) in 11 grandi città italiane, da LST/NDVI MODIS e popolazione. Codice dell'articolo su *PLoS ONE* (2015). |
+| [**rAedesSim**](https://github.com/alfcrisci/rAedesSim) | R | Modello della dinamica di popolazione della zanzara tigre (*Aedes albopictus*) guidato dal meteo. |
 | [**PyMeteoSalute**](https://github.com/alfcrisci/PyMeteoSalute) | Python | La prima libreria Python di indici biometeorologici per il comfort umano, da cui è nato `salutepy`. |
+
+### 🆕 Novità 2026
+
+- **salutepy** e **urbanheatisland**: nuove release (novembre 2026)
+- **meteosalute**: nuovo repository per il progetto Worklimate / Meteosalute
+- **beating_heat**: dati e codice dello studio sul ruolo delle piante urbane contro il caldo
+- **livi_percezioneclima**, **IBE_itinerary**: app Streamlit per la percezione del clima e per percorsi su mappa interattiva
+
+---
+
+## 📚 Pubblicazioni scelte / Selected publications
+
+- **Surface urban heat islands in Italian metropolitan cities: tree cover and impervious surface influences** — *Science of the Total Environment*, 2020 · [doi](https://doi.org/10.1016/j.scitotenv.2020.142334)
+- **The impact of built-up surfaces on land surface temperatures in Italian urban areas** — *Science of the Total Environment*, 2016 · [doi](https://doi.org/10.1016/j.scitotenv.2016.02.029)
+- **Urban-hazard risk analysis: mapping of heat-related risks in the elderly in major Italian cities** — *PLoS ONE*, 2015 · [doi](https://doi.org/10.1371/journal.pone.0127277) · codice: [mapheatrisk](https://github.com/alfcrisci/mapheatrisk)
+- **An occupational heat–health warning system for Europe: the HEAT-SHIELD platform** — *IJERPH*, 2019 · [doi](https://doi.org/10.3390/ijerph16162890)
+- **Thermal summer diurnal hot-spot analysis: the role of local urban features layers** — *Remote Sensing*, 2021 · [doi](https://doi.org/10.3390/rs13030538)
+- **Increasing heatwave hazards in the southeastern European Union capitals** — *Atmosphere*, 2017 · [doi](https://doi.org/10.3390/atmos8070115)
+- **Monitoring environmental heat on urban green infrastructure in central Italy based on the Florence case study** — *Scientific Reports*, 2026 · [doi](https://doi.org/10.1038/s41598-025-34090-4)
+- **Exploring the effectiveness of a heat-related occupational prevention policy: a case study from Italy** — *JESEE*, 2025 · [doi](https://doi.org/10.1038/s41370-025-00831-w)
+
+➡️ Elenco completo su [IRIS CNR](https://iris.cnr.it/cris/rp/rp23893) e [ORCID](https://orcid.org/0000-0002-5495-6695).
+
+---
+
+## 🌍 Altro nei miei repository / More in my repositories
+
+- **Dati climatici sull'Italia**: indici climatici, rianalisi, serie storiche ([rClimateIndex](https://github.com/alfcrisci/rClimateIndex), [rWeatherITA](https://github.com/alfcrisci/rWeatherITA), [extremeTuscany_rainfall](https://github.com/alfcrisci/extremeTuscany_rainfall))
+- **Social media come sensore**: Twitter per le allerte meteo e le ondate di calore ([rTwChannel](https://github.com/alfcrisci/rTwChannel), [EMS_heat_twitter](https://github.com/alfcrisci/EMS_heat_twitter))
+- **OpenStreetMap e geodati** per l'Italia ([italian_osm_geonames](https://github.com/alfcrisci/italian_osm_geonames), [rOSMita_extracts](https://github.com/alfcrisci/rOSMita_extracts))
+- **Dati e codice degli articoli**, condivisi per la riproducibilità
+- **Scuola e divulgazione**: tirocini, app per la scuola, *"La città che scotta"*
 
 ## 🧰 Strumenti / Tools
 
@@ -34,24 +93,25 @@ reproducible code and data.*
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![GDAL](https://img.shields.io/badge/GDAL%20%2F%20terra%20%2F%20sf-5CAE58)
+![terra / sf / GDAL](https://img.shields.io/badge/terra%20%2F%20sf%20%2F%20GDAL-5CAE58)
+![NetCDF / GRIB](https://img.shields.io/badge/NetCDF%20%2F%20GRIB-4B8BBE)
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?logo=leaflet&logoColor=white)
 ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?logo=openstreetmap&logoColor=white)
+![Zenodo](https://img.shields.io/badge/Zenodo-1682D4?logo=zenodo&logoColor=white)
 
-## 🌍 Altri temi nei miei repository / Other topics
+## 📊 Statistiche GitHub
 
-- **Dati climatici sull'Italia**: indici climatici, rianalisi, serie storiche, estremi di pioggia in Toscana
-- **Telerilevamento**: MODIS e ASTER, LST e NDVI
-- **Social media come sensore**: analisi di Twitter per allerte meteo e ondate di calore
-- **OpenStreetMap e geodati** per l'Italia
-- **Dati e codice degli articoli**, condivisi per la riproducibilità
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alfcrisci&show_icons=true&count_private=false&hide_border=true&locale=it" alt="Statistiche GitHub">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alfcrisci&layout=compact&hide_border=true&locale=it" alt="Linguaggi più usati">
+</p>
+
+---
 
 ## 📫 Contatti / Contact
 
-[![Email CNR](https://img.shields.io/badge/alfonso.crisci@cnr.it-005a9c?logo=maildotru&logoColor=white)](mailto:alfonso.crisci@cnr.it)
-[![Gmail](https://img.shields.io/badge/alfcrisci@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:alfcrisci@gmail.com)
-
 - ✉️ Lavoro / Work: [alfonso.crisci@cnr.it](mailto:alfonso.crisci@cnr.it)
 - ✉️ Personale / Personal: [alfcrisci@gmail.com](mailto:alfcrisci@gmail.com)
+- 🏛️ Istituto per la BioEconomia — CNR, Firenze · [www.ibe.cnr.it](https://www.ibe.cnr.it)
 
-Istituto per la BioEconomia — CNR, Firenze · [www.ibe.cnr.it](https://www.ibe.cnr.it)
+Sono aperto a collaborazioni su **clima, caldo e salute**, clima urbano e strumenti open source per la biometeorologia.
