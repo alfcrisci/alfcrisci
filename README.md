@@ -111,6 +111,20 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 - **Dati e codice degli articoli**, condivisi per la riproducibilità
 - **Scuola e divulgazione**: tirocini, app per la scuola, *"La città che scotta"*
 
+## 📄 CV e bibliografia / CV and bibliography
+
+| Documento | PDF | Word |
+|---|---|---|
+| CV breve (italiano) | [PDF](cv/CV_breve_Alfonso_Crisci_IT.pdf) | [DOCX](cv/CV_breve_Alfonso_Crisci_IT.docx) |
+| CV completo (italiano) | [PDF](cv/CV_completo_Alfonso_Crisci_IT.pdf) | [DOCX](cv/CV_completo_Alfonso_Crisci_IT.docx) |
+| CV short (English) | [PDF](cv/CV_short_Alfonso_Crisci_EN.pdf) | [DOCX](cv/CV_short_Alfonso_Crisci_EN.docx) |
+| CV full (English) | [PDF](cv/CV_full_Alfonso_Crisci_EN.pdf) | [DOCX](cv/CV_full_Alfonso_Crisci_EN.docx) |
+| Europass (italiano) | [PDF](cv/Europass_CV_Alfonso_Crisci_IT.pdf) | [DOCX](cv/Europass_CV_Alfonso_Crisci_IT.docx) |
+| Europass (English) | [PDF](cv/Europass_CV_Alfonso_Crisci_EN.pdf) | [DOCX](cv/Europass_CV_Alfonso_Crisci_EN.docx) |
+
+**Bibliografia completa** (186 voci: articoli, capitoli, atti, software, dataset, presentazioni) da OpenAlex e Zenodo, dicembre 2026:
+[BibTeX](bibliografia/alfcrisci_publications.bib) · [RIS](bibliografia/alfcrisci_publications.ris) — importabili in Zotero, Mendeley, EndNote, JabRef.
+
 ## 🧰 Strumenti / Tools
 
 ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
