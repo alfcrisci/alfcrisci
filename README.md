@@ -1,7 +1,7 @@
 <h1 align="center">Alfonso Crisci</h1>
 
 <p align="center">
-  <b>Ricercatore in biometeorologia, clima e salute</b> · CNR – Istituto per la BioEconomia (IBE), Firenze<br>
+  <b>Ricercatore in biometeorologia, clima/meteo </b> · CNR – Istituto per la BioEconomia (IBE), Firenze<br>
   <i>Biometeorology, climate &amp; health researcher · National Research Council of Italy (CNR-IBE), Florence</i>
 </p>
 
@@ -148,7 +148,7 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 
 ## 📫 Contatti / Contact
 
-- ✉️ Lavoro / Work: [alfonso.crisci@ibe.cnr.it](mailto:alfonso.crisci@ibe.cnr.it)
+- ✉️ Lavoro / Work: [alfonso.crisci@cnr.it](mailto:alfonso.crisci@cnr.it)
 - ✉️ Personale / Personal: [alfcrisci@gmail.com](mailto:alfcrisci@gmail.com)
 - 🏛️ Istituto per la BioEconomia — CNR, Firenze · [www.ibe.cnr.it](https://www.ibe.cnr.it)
 
