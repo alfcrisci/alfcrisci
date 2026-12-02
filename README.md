@@ -134,7 +134,7 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 
 ## 📫 Contatti / Contact
 
-- ✉️ Lavoro / Work: [alfonso.crisci@ibe.cnr.it](mailto:alfonso.crisci@ibe.cnr.it)
+- ✉️ Lavoro / Work: [alfonso.crisci@cnr.it](mailto:alfonso.crisci@cnr.it)
 - ✉️ Personale / Personal: [alfcrisci@gmail.com](mailto:alfcrisci@gmail.com)
 - 🏛️ Istituto per la BioEconomia — CNR, Firenze · [www.ibe.cnr.it](https://www.ibe.cnr.it)
 
