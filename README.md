@@ -114,4 +114,4 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 - ✉️ Personale / Personal: [alfcrisci@gmail.com](mailto:alfcrisci@gmail.com)
 - 🏛️ Istituto per la BioEconomia — CNR, Firenze · [www.ibe.cnr.it](https://www.ibe.cnr.it)
 
-Sono aperto a collaborazioni su **clima, caldo e salute**, clima urbano e strumenti open source per la biometeorologia.
+Sono aperto a collaborazioni su **clima, comfort termico e biodiversità, clima urbano e strumenti open source per la biometeorologia**.
