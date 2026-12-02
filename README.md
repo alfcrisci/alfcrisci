@@ -11,7 +11,7 @@
   <a href="https://iris.cnr.it/cris/rp/rp23893"><img src="https://img.shields.io/badge/Pubblicazioni-IRIS%20CNR-lightgrey" alt="IRIS CNR"></a>
   <a href="https://scholar.google.it/citations?user=D6YYpg0AAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-profilo-4285F4?logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://openalex.org/authors/orcid:0000-0002-5495-6695"><img src="https://img.shields.io/badge/OpenAlex-profilo-orange" alt="OpenAlex"></a>
-  <a href="mailto:alfonso.crisci@ibe.cnr.it"><img src="https://img.shields.io/badge/alfonso.crisci@ibe.cnr.it-005a9c?logo=maildotru&logoColor=white" alt="Email CNR"></a>
+  <a href="mailto:alfonso.crisci@cnr.it"><img src="https://img.shields.io/badge/alfonso.crisci@cnr.it-005a9c?logo=maildotru&logoColor=white" alt="Email CNR"></a>
   <a href="mailto:alfcrisci@gmail.com"><img src="https://img.shields.io/badge/alfcrisci@gmail.com-D14836?logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
