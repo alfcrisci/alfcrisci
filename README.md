@@ -1,7 +1,7 @@
-<h1 align="center">Alfonso Crisci </h1>
+<h1 align="center">Ciao, sono Alfonso Crisci 👋</h1>
 
 <p align="center">
-  <b>Ricercatore in biometeorologia, climatologia e biodiversità</b> · CNR – Istituto per la BioEconomia (IBE), Firenze<br>
+  <b>Ricercatore in biometeorologia, clima e salute</b> · CNR – Istituto per la BioEconomia (IBE), Firenze<br>
   <i>Biometeorology, climate &amp; health researcher · National Research Council of Italy (CNR-IBE), Florence</i>
 </p>
 
@@ -63,18 +63,25 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 
 ## 🔭 Progetti in evidenza / Featured projects
 
-| Progetto | Linguaggio | Cosa fa |
-|---|---|---|
-| [**salutepy**](https://github.com/alfcrisci/salutepy) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24525397-blue)](https://doi.org/10.5281/zenodo.24525397) | Python | Indici biometeorologici e di stress da calore (UTCI, PET, PMV, WBGT di Liljegren, heat index, humidex…) su dati in griglia GRIB, NetCDF e GeoTIFF. È la catena operativa **Meteosalute** del CNR-IBE in Python, con kernel compilati (numba). |
-| [**rBiometeo**](https://github.com/alfcrisci/rBiometeo) | R / JavaScript | Pacchetto R (via V8) con le funzioni biometeorologiche della libreria `biometeo.js`, base della catena Meteosalute in R. |
-| [**urbanheatisland**](https://github.com/alfcrisci/urbanheatisland) | R | Isola di calore urbana: acquisizione LST MODIS (AppEEARS), interpolazione della temperatura dell'aria, metriche UHI, downscaling (regression kriging, random forest) e hotspot (Getis-Ord Gi\*, Local Moran). |
-| [**mapheatrisk**](https://github.com/alfcrisci/mapheatrisk) | R | Mappe a 100 m del rischio da caldo per gli anziani (indice HERI) in 11 grandi città italiane, da LST/NDVI MODIS e popolazione. Codice dell'articolo su *PLoS ONE* (2015). |
-| [**rAedesSim**](https://github.com/alfcrisci/rAedesSim) | R | Modello della dinamica di popolazione della zanzara tigre (*Aedes albopictus*) guidato dal meteo. |
-| [**PyMeteoSalute**](https://github.com/alfcrisci/PyMeteoSalute) | Python | La prima libreria Python di indici biometeorologici per il comfort umano, da cui è nato `salutepy`. |
+| Progetto | Linguaggio | DOI | Cosa fa |
+|---|---|---|---|
+| [**salutepy**](https://github.com/alfcrisci/salutepy) | Python | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24525397.svg)](https://doi.org/10.5281/zenodo.24525397) | Indici biometeorologici e di stress da calore (UTCI, PET, PMV, WBGT di Liljegren, heat index, humidex…) su dati in griglia GRIB, NetCDF e GeoTIFF. È la catena operativa **Meteosalute** del CNR-IBE in Python, con kernel compilati (numba). |
+| [**rBiometeo**](https://github.com/alfcrisci/rBiometeo) | R / JavaScript | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4670196.svg)](https://doi.org/10.5281/zenodo.4670196) | Pacchetto R (via V8) con le funzioni biometeorologiche della libreria `biometeo.js`, base della catena Meteosalute in R. |
+| [**urbanheatisland**](https://github.com/alfcrisci/urbanheatisland) | R | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24504073.svg)](https://doi.org/10.5281/zenodo.24504073) | Isola di calore urbana: acquisizione LST MODIS (AppEEARS), interpolazione della temperatura dell'aria, metriche UHI, downscaling (regression kriging, random forest) e hotspot (Getis-Ord Gi\*, Local Moran). |
+| [**mapheatrisk**](https://github.com/alfcrisci/mapheatrisk) | R | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746625.svg)](https://doi.org/10.5281/zenodo.24746625) | Mappe a 100 m del rischio da caldo per gli anziani (indice HERI) in 11 grandi città italiane, da LST/NDVI MODIS e popolazione. Codice dell'articolo su *PLoS ONE* (2015). |
+| [**rAedesSim**](https://github.com/alfcrisci/rAedesSim) | R | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746332.svg)](https://doi.org/10.5281/zenodo.24746332) | Modello della dinamica di popolazione della zanzara tigre (*Aedes albopictus*) guidato dal meteo. |
+| [**PyMeteoSalute**](https://github.com/alfcrisci/PyMeteoSalute) | Python | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746568.svg)](https://doi.org/10.5281/zenodo.24746568) | La prima libreria Python di indici biometeorologici per il comfort umano, da cui è nato `salutepy`. |
+| [**pyzoocomfort**](https://github.com/alfcrisci/pyzoocomfort) | Python | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21886543.svg)](https://doi.org/10.5281/zenodo.21886543) | Previsione e monitoraggio dello stress da caldo negli animali (cane, gatto, cavallo, bovino, ovino, broiler, galline ovaiole): livelli di rischio da WBGT orario, ore a rischio e durata degli episodi. |
+| [**rWindrose**](https://github.com/alfcrisci/rWindrose) | R | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1134592.svg)](https://doi.org/10.5281/zenodo.1134592) | Rose dei venti meteorologiche da dati di velocità e direzione del vento (ggplot2). Fork migliorato del pacchetto *windrose* di T. Hopper. |
+| [**thermalcomfort**](https://github.com/alfcrisci/thermalcomfort) | JavaScript | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3491491.svg)](https://doi.org/10.5281/zenodo.3491491) | Piccola libreria JavaScript per calcolare gli indici biometeorologici nel browser o in Node. |
+
+*I DOI Zenodo sono "concept DOI": rimandano sempre all'ultima versione di ogni pacchetto.*
 
 ### 🆕 Novità 2026
 
 - **salutepy** e **urbanheatisland**: nuove release (novembre 2026)
+- **pyzoocomfort**: nuovo pacchetto per lo stress da caldo negli animali (agosto 2026)
+- **mapheatrisk**, **PyMeteoSalute**, **rAedesSim**: archiviati su Zenodo con DOI (dicembre 2026)
 - **meteosalute**: nuovo repository per il progetto Worklimate / Meteosalute
 - **beating_heat**: dati e codice dello studio sul ruolo delle piante urbane contro il caldo
 - **livi_percezioneclima**, **IBE_itinerary**: app Streamlit per la percezione del clima e per percorsi su mappa interattiva
@@ -131,4 +138,4 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 - ✉️ Personale / Personal: [alfcrisci@gmail.com](mailto:alfcrisci@gmail.com)
 - 🏛️ Istituto per la BioEconomia — CNR, Firenze · [www.ibe.cnr.it](https://www.ibe.cnr.it)
 
-Sono aperto a collaborazioni su **clima, comfort termico e biodiversità, clima urbano e strumenti open source per la biometeorologia**.
+Sono aperto a collaborazioni su **clima, caldo e salute**, clima urbano e strumenti open source per la biometeorologia.
