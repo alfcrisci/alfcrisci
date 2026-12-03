@@ -70,6 +70,7 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 | [**urbanheatisland**](https://github.com/alfcrisci/urbanheatisland) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24504073.svg)](https://doi.org/10.5281/zenodo.24504073) | R | Isola di calore urbana: acquisizione LST MODIS (AppEEARS), interpolazione della temperatura dell'aria, metriche UHI, downscaling (regression kriging, random forest) e hotspot (Getis-Ord Gi\*, Local Moran). |
 | [**mapheatrisk**](https://github.com/alfcrisci/mapheatrisk) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746625.svg)](https://doi.org/10.5281/zenodo.24746625) | R | Mappe a 100 m del rischio da caldo per gli anziani (indice HERI): riproduce l'articolo su *PLoS ONE* (2015) per 11 grandi città e lo estende a qualsiasi area italiana con i censimenti ISTAT 2021/2023 (anziani 65+ o 75+) e i dati MODIS di `urbanheatisland`. Include la vicinanza a fontanelle, supermercati e alberi (OpenStreetMap, ESA WorldCover), l'analisi di sensibilità dei pesi e il confronto fra scenari con matrici di transizione. |
 | [**rAedesSim**](https://github.com/alfcrisci/rAedesSim) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746332.svg)](https://doi.org/10.5281/zenodo.24746332) | R | Modello della dinamica di popolazione della zanzara tigre (*Aedes albopictus*) guidato dal meteo. |
+| [**pyaedessim**](https://github.com/alfcrisci/pyaedessim) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24776787.svg)](https://doi.org/10.5281/zenodo.24776787) | Python | Versione Python migliorata di `rAedesSim` per la dinamica di popolazione di *Aedes albopictus* da dati meteo giornalieri, con bilancio idrico dinamico dei contenitori (schiusa guidata dalla pioggia). |
 | [**PyMeteoSalute**](https://github.com/alfcrisci/PyMeteoSalute) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746568.svg)](https://doi.org/10.5281/zenodo.24746568) | Python | La prima libreria Python di indici biometeorologici per il comfort umano, da cui è nato `salutepy`. |
 | [**pyzoocomfort**](https://github.com/alfcrisci/pyzoocomfort) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21886543.svg)](https://doi.org/10.5281/zenodo.21886543) | Python | Previsione e monitoraggio dello stress da caldo negli animali (cane, gatto, cavallo, bovino, ovino, broiler, galline ovaiole): livelli di rischio da WBGT orario, ore a rischio e durata degli episodi. |
 | [**rWindrose**](https://github.com/alfcrisci/rWindrose) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1134592.svg)](https://doi.org/10.5281/zenodo.1134592) | R | Rose dei venti meteorologiche da dati di velocità e direzione del vento (ggplot2). Fork migliorato del pacchetto *windrose* di T. Hopper. |
@@ -82,6 +83,7 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 - **salutepy** e **urbanheatisland**: nuove release (novembre 2026)
 - **pyzoocomfort**: nuovo pacchetto per lo stress da caldo negli animali (agosto 2026)
 - **mapheatrisk** 1.5.0 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24761649.svg)](https://doi.org/10.5281/zenodo.24761649): pacchetto R senza dati, con censuari ISTAT, dati MODIS tramite `urbanheatisland`, fattori di adattamento (fontanelle, negozi, alberi), confronto fra scenari e mappe della quota di anziani (dicembre 2026)
+- **pyaedessim**: nuovo pacchetto Python per la simulazione di *Aedes albopictus*, archiviato su Zenodo (dicembre 2026)
 - **mapheatrisk**, **PyMeteoSalute**, **rAedesSim**: archiviati su Zenodo con DOI (dicembre 2026)
 - **meteosalute**: nuovo repository per il progetto Worklimate / Meteosalute
 - **beating_heat**: dati e codice dello studio sul ruolo delle piante urbane contro il caldo
@@ -123,7 +125,7 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 | Europass (italiano) | [PDF](cv/Europass_CV_Alfonso_Crisci_IT.pdf) | [DOCX](cv/Europass_CV_Alfonso_Crisci_IT.docx) |
 | Europass (English) | [PDF](cv/Europass_CV_Alfonso_Crisci_EN.pdf) | [DOCX](cv/Europass_CV_Alfonso_Crisci_EN.docx) |
 
-**Bibliografia completa** (186 voci: articoli, capitoli, atti, software, dataset, presentazioni) da OpenAlex e Zenodo, dicembre 2026:
+**Bibliografia completa** (187 voci: articoli, capitoli, atti, software, dataset, presentazioni) da OpenAlex e Zenodo, dicembre 2026:
 [BibTeX](bibliografia/alfcrisci_publications.bib) · [RIS](bibliografia/alfcrisci_publications.ris) — importabili in Zotero, Mendeley, EndNote, JabRef.
 
 ## 🧰 Strumenti / Tools
