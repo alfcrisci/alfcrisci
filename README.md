@@ -74,6 +74,9 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 | [**PyMeteoSalute**](https://github.com/alfcrisci/PyMeteoSalute) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746568.svg)](https://doi.org/10.5281/zenodo.24746568) | Python | La prima libreria Python di indici biometeorologici per il comfort umano, da cui è nato `salutepy`. |
 | [**pyzoocomfort**](https://github.com/alfcrisci/pyzoocomfort) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21886543.svg)](https://doi.org/10.5281/zenodo.21886543) | Python | Previsione e monitoraggio dello stress da caldo negli animali (cane, gatto, cavallo, bovino, ovino, broiler, galline ovaiole): livelli di rischio da WBGT orario, ore a rischio e durata degli episodi. |
 | [**rWindrose**](https://github.com/alfcrisci/rWindrose) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1134592.svg)](https://doi.org/10.5281/zenodo.1134592) | R | Rose dei venti meteorologiche da dati di velocità e direzione del vento (ggplot2). Fork migliorato del pacchetto *windrose* di T. Hopper. |
+| [**rHeatWave**](https://github.com/alfcrisci/rHeatWave) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24793669.svg)](https://doi.org/10.5281/zenodo.24793669) | R | Giorni critici e ondate di calore in serie meteorologiche giornaliere, con molte definizioni dalla letteratura e dai servizi meteo nazionali, tabelle degli eventi e metriche annuali per confrontarle. |
+| [**rColdWave**](https://github.com/alfcrisci/rColdWave) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24795669.svg)](https://doi.org/10.5281/zenodo.24795669) | R | Giorni freddi e ondate di freddo (cold spell) in serie meteorologiche giornaliere, con soglie da percentili bassi specifici di stazione: il complemento "freddo" di `rHeatWave`. |
+| [**rClimateIndex**](https://github.com/alfcrisci/rClimateIndex) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24819983.svg)](https://doi.org/10.5281/zenodo.24819983) | R | Indici climatici globali e di teleconnessione pubblicati dalla NOAA, scaricati come data frame ordinati e messi in relazione con le serie climatiche locali. |
 | [**thermalcomfort**](https://github.com/alfcrisci/thermalcomfort) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3491491.svg)](https://doi.org/10.5281/zenodo.3491491) | JavaScript | Piccola libreria JavaScript per calcolare gli indici biometeorologici nel browser o in Node. |
 
 *I DOI Zenodo sono "concept DOI": rimandano sempre all'ultima versione di ogni pacchetto.*
@@ -85,6 +88,7 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 - **mapheatrisk** 1.5.0 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24761649.svg)](https://doi.org/10.5281/zenodo.24761649): pacchetto R senza dati, con censuari ISTAT, dati MODIS tramite `urbanheatisland`, fattori di adattamento (fontanelle, negozi, alberi), confronto fra scenari e mappe della quota di anziani (dicembre 2026)
 - **pyaedessim**: nuovo pacchetto Python per la simulazione di *Aedes albopictus*, archiviato su Zenodo (dicembre 2026)
 - **mapheatrisk**, **PyMeteoSalute**, **rAedesSim**: archiviati su Zenodo con DOI (dicembre 2026)
+- **rHeatWave**, **rColdWave**, **rClimateIndex**: archiviati su Zenodo con DOI (dicembre 2026)
 - **meteosalute**: nuovo repository per il progetto Worklimate / Meteosalute
 - **beating_heat**: dati e codice dello studio sul ruolo delle piante urbane contro il caldo
 - **livi_percezioneclima**, **IBE_itinerary**: app Streamlit per la percezione del clima e per percorsi su mappa interattiva
