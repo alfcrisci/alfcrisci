@@ -3525,3 +3525,40 @@ UR  - https://doi.org/10.5281/zenodo.24776787
 ID  - Crisci2026pyaedessim
 ER  - 
 
+TY  - COMP
+AU  - Crisci, Alfonso
+AU  - Morabito, Marco
+TI  - rHeatWave: Detection, Classification and Metrics of Heat Waves in Daily Weather Series
+PY  - 2026
+DA  - 2026/12/04
+T2  - Zenodo
+PB  - Zenodo
+DO  - 10.5281/zenodo.24793669
+UR  - https://doi.org/10.5281/zenodo.24793669
+ID  - Crisci2026rHeatWave
+ER  - 
+
+TY  - COMP
+AU  - Crisci, Alfonso
+TI  - rColdWave: Cold-Wave Day Classifier in R
+PY  - 2026
+DA  - 2026/12/04
+T2  - Zenodo
+PB  - Zenodo
+DO  - 10.5281/zenodo.24795669
+UR  - https://doi.org/10.5281/zenodo.24795669
+ID  - Crisci2026rColdWave
+ER  - 
+
+TY  - COMP
+AU  - Crisci, Alfonso
+TI  - rClimateIndex: Retrieve Global Climate Indices for Teleconnection Analysis
+PY  - 2026
+DA  - 2026/12/04
+T2  - Zenodo
+PB  - Zenodo
+DO  - 10.5281/zenodo.24819983
+UR  - https://doi.org/10.5281/zenodo.24819983
+ID  - Crisci2026rClimateIndex
+ER  - 
+

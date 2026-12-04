@@ -129,7 +129,7 @@ statistics, and turning results into operational tools such as the CNR-IBE **Met
 | Europass (italiano) | [PDF](cv/Europass_CV_Alfonso_Crisci_IT.pdf) | [DOCX](cv/Europass_CV_Alfonso_Crisci_IT.docx) |
 | Europass (English) | [PDF](cv/Europass_CV_Alfonso_Crisci_EN.pdf) | [DOCX](cv/Europass_CV_Alfonso_Crisci_EN.docx) |
 
-**Bibliografia completa** (187 voci: articoli, capitoli, atti, software, dataset, presentazioni) da OpenAlex e Zenodo, dicembre 2026:
+**Bibliografia completa** (190 voci: articoli, capitoli, atti, software, dataset, presentazioni) da OpenAlex e Zenodo, dicembre 2026:
 [BibTeX](bibliografia/alfcrisci_publications.bib) · [RIS](bibliografia/alfcrisci_publications.ris) — importabili in Zotero, Mendeley, EndNote, JabRef.
 
 ## 🧰 Strumenti / Tools
